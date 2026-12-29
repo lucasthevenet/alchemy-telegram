@@ -1,11 +1,11 @@
 {
-  "refreshed_at": "2026-08-25T00:45:13.904Z",
+  "refreshed_at": "2026-12-29T15:27:55.478Z",
   "parser": "@gramio/schema-parser@1.2.0",
   "sources": {
     "spec/telegram-bot-api.html": {
       "url": "https://core.telegram.org/bots/api",
-      "sha256": "f3763048e2c38b9504f64c8b38929156d3fffdfcfeae1d591794590493068f34",
-      "bytes": 860065
+      "sha256": "c2988e46af42657cd341a7b9f5941fe0b7440278d19b888fe9f9b7b77fe2ee75",
+      "bytes": 912822
     },
     "spec/currencies.json": {
       "url": "https://core.telegram.org/bots/payments/currencies.json",
@@ -14,8 +14,8 @@
     },
     "spec/oracles/paulsonoflars-api.json": {
       "url": "https://raw.githubusercontent.com/PaulSonOfLars/telegram-bot-api-spec/master/api.json",
-      "sha256": "721b79d431352eea4a9764ad5ee071f738a20373262bfb7da7171a5d2fe13f4f",
-      "bytes": 893817
+      "sha256": "2b2d9d2795ac663894f26791e6458bcb9dbf275f058cdc31e0e49faf11f5cbc5",
+      "bytes": 951819
     }
   }
 }
